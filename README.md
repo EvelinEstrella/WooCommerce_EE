@@ -43,4 +43,4 @@ El objetivo de este proyecto es desarrollar una tienda en línea funcional aplic
 ---
 
 ## 👩‍💻 Autor
-Proyecto desarrollado por Estrella Corona para la materia de Tecnologías Web.
+Proyecto desarrollado por Evelin Estrella Corona Matlalcuatzi y Elizabeth Muñoz Astorga.
