@@ -1,0 +1,30 @@
+[
+    {
+        "link": "http:\/\/localhost\/eecollection\/post-type-elementor_library-sitemap-1.xml",
+        "updated": "2026-05-06T17:41:06+00:00"
+    },
+    {
+        "link": "http:\/\/localhost\/eecollection\/post-type-page-sitemap-1.xml",
+        "updated": "2026-05-06T17:41:06+00:00"
+    },
+    {
+        "link": "http:\/\/localhost\/eecollection\/post-type-post-sitemap-1.xml",
+        "updated": "2026-05-06T17:41:06+00:00"
+    },
+    {
+        "link": "http:\/\/localhost\/eecollection\/post-type-product-sitemap-1.xml",
+        "updated": "2026-05-06T17:41:07+00:00"
+    },
+    {
+        "link": "http:\/\/localhost\/eecollection\/taxonomy-type-category-sitemap-1.xml",
+        "updated": "2026-05-06T17:41:07+00:00"
+    },
+    {
+        "link": "http:\/\/localhost\/eecollection\/taxonomy-type-product_cat-sitemap-1.xml",
+        "updated": "2026-05-06T17:41:07+00:00"
+    },
+    {
+        "link": "http:\/\/localhost\/eecollection\/taxonomy-type-product_tag-sitemap-1.xml",
+        "updated": "2026-05-06T17:41:07+00:00"
+    }
+]
